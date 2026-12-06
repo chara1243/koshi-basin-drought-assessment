@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using the code."
+title: "Koshi River Basin Drought Assessment, Nepal"
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+type: software
+license: MIT
